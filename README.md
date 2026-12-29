@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Animated Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=210&section=header&text=Diego%20Santos&fontSize=56&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20%E2%80%A2%20%40IBM%20%E2%80%A2%20S%C3%A3o%20Paulo%2C%20Brazil&descAlignY=62&descSize=17&descColor=c9d1d9" alt="Diego Santos Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=210&section=header&text=Diego%20Santos&fontSize=56&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Software%20Engineer%20%E2%80%A2%20M.Sc.%20Candidate%20%E2%80%A2%20%40IBM%20%E2%80%A2%20S%C3%A3o%20Paulo%2C%20BR&descAlignY=62&descSize=16&descColor=c9d1d9" alt="Diego Santos Banner" />
 
 <!-- Dynamic Typing Tagline -->
 <a href="https://www.linkedin.com/in/diego-s-araujo/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&height=40&lines=Systems+%26+Backend+with+Rust%2C+TypeScript+%26+PostgreSQL;Modern+Web+Apps+with+Next.js%2C+React+%26+Vite;Exploring+AI+Engineering%2C+Security+%26+Agentic+Workflows" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=660&height=40&lines=Systems+%26+Backend+with+Rust%2C+TypeScript+%26+PostgreSQL;Modern+Web+Apps+with+Next.js%2C+React%2C+Angular+%26+Vite;Researcher+in+AI%2C+Cybersecurity+%26+Intelligent+Security" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -30,10 +30,15 @@
 const diego = {
   role: "Software Engineer",
   company: "@IBM",
+  education: "M.Sc. Candidate in Software Engineering",
   location: "São Paulo, Brazil 🇧🇷",
   linkedin: "https://www.linkedin.com/in/diego-s-araujo/",
-  languages: ["TypeScript", "Rust", "JavaScript", "SQL (PLpgSQL)", "Shell", "Python", "HCL"],
-  focus: ["Systems & Backend", "Full-Stack Web", "AI & Agentic Systems", "Security & Identity"],
+  research: [
+    "Software Engineering",
+    "Cybersecurity",
+    "Intelligent Security",
+    "Artificial Intelligence",
+  ],
   mindset: "Build fast, keep it clean, ship with purpose.",
 };
 ```
@@ -43,9 +48,9 @@ const diego = {
 | Area | What I do |
 | :--- | :--- |
 | **Systems & Backend** | High-reliability services and engines with **Rust**, **Node.js**, **TypeScript** & **PostgreSQL (PLpgSQL)** |
-| **Frontend & UI** | Responsive, modern web interfaces with **Next.js**, **React**, **Vite** & **CSS/HTML** |
+| **Frontend & UI** | Responsive, modern web interfaces with **Next.js**, **React**, **Angular**, **Vite** & **CSS/HTML** |
 | **Infra & Automation** | Infrastructure as Code (**OpenTofu / HCL**), **Shell** tooling, **Python** scripts & **GitHub Actions** |
-| **AI & Security** | Practical agentic workflows, identity fundamentals, and resilient architecture |
+| **Research & Security** | M.Sc. research bridging **Software Engineering**, **Cybersecurity**, **Intelligent Security** & **AI** |
 
 <p align="center">
   <img width="100%" src="./assets/pulse-line.svg" alt="" />
@@ -64,7 +69,7 @@ const diego = {
 
 <sub>**Frameworks, Runtime & Data**</sub><br/>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,nodejs,pnpm,postgres&theme=dark" alt="Frameworks and Data" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,angular,vite,nodejs,pnpm,postgres&theme=dark" alt="Frameworks and Data" />
 </a>
 
 <br/><br/>
