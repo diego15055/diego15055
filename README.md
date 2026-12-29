@@ -5,7 +5,7 @@
 
 <!-- Dynamic Typing Tagline -->
 <a href="https://www.linkedin.com/in/diego-s-araujo/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&height=40&lines=Building+modern+web+apps+%26+scalable+APIs;Exploring+AI+Engineering+%26+Agentic+Workflows;Focused+on+Security%2C+DX+%26+Clean+Architecture" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&height=40&lines=Systems+%26+Backend+with+Rust%2C+TypeScript+%26+PostgreSQL;Modern+Web+Apps+with+Next.js%2C+React+%26+Vite;Exploring+AI+Engineering%2C+Security+%26+Agentic+Workflows" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -32,7 +32,8 @@ const diego = {
   company: "@IBM",
   location: "São Paulo, Brazil 🇧🇷",
   linkedin: "https://www.linkedin.com/in/diego-s-araujo/",
-  focus: ["Full-Stack Engineering", "AI & Agentic Systems", "Security & Identity"],
+  languages: ["TypeScript", "Rust", "JavaScript", "SQL (PLpgSQL)", "Shell", "Python", "HCL"],
+  focus: ["Systems & Backend", "Full-Stack Web", "AI & Agentic Systems", "Security & Identity"],
   mindset: "Build fast, keep it clean, ship with purpose.",
 };
 ```
@@ -41,10 +42,10 @@ const diego = {
 
 | Area | What I do |
 | :--- | :--- |
-| **Frontend & UI** | Crafting responsive, accessible interfaces with **React**, **Angular**, and **TypeScript** |
-| **Backend & APIs** | Designing reliable services and data pipelines with **Node.js**, **Java**, **PostgreSQL** & **MongoDB** |
-| **AI & Developer Tooling** | Building practical automation, LLM workflows, and bootstrap harnesses for modern engineering |
-| **Security & Architecture** | Applying clean architecture, identity fundamentals, and resilient system design |
+| **Systems & Backend** | High-reliability services and engines with **Rust**, **Node.js**, **TypeScript** & **PostgreSQL (PLpgSQL)** |
+| **Frontend & UI** | Responsive, modern web interfaces with **Next.js**, **React**, **Vite** & **CSS/HTML** |
+| **Infra & Automation** | Infrastructure as Code (**OpenTofu / HCL**), **Shell** tooling, **Python** scripts & **GitHub Actions** |
+| **AI & Security** | Practical agentic workflows, identity fundamentals, and resilient architecture |
 
 <p align="center">
   <img width="100%" src="./assets/pulse-line.svg" alt="" />
@@ -54,9 +55,31 @@ const diego = {
 
 <div align="center">
 
+<sub>**Languages**</sub><br/>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,angular,nodejs,java,postgres,mongodb,docker,git,github&theme=dark" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=ts,js,rust,python,bash,html,css&theme=dark" alt="Languages" />
 </a>
+
+<br/><br/>
+
+<sub>**Frameworks, Runtime & Data**</sub><br/>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,nodejs,pnpm,postgres&theme=dark" alt="Frameworks and Data" />
+</a>
+
+<br/><br/>
+
+<sub>**Infra, CI/CD & Tooling**</sub><br/>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=terraform,docker,githubactions,git,github&theme=dark" alt="Infra and Tooling" />
+</a>
+
+<br/><br/>
+
+![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=flat-square&logo=opentofu&logoColor=000000)
+![PLpgSQL](https://img.shields.io/badge/PL%2FpgSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Encore](https://img.shields.io/badge/Encore-161B22?style=flat-square&logoColor=white)
+![Makefile](https://img.shields.io/badge/Makefile-30363D?style=flat-square&logo=gnu&logoColor=white)
 
 </div>
 
