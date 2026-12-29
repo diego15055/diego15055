@@ -5,7 +5,7 @@
 
 <!-- Dynamic Typing Tagline -->
 <a href="https://www.linkedin.com/in/diego-s-araujo/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=660&height=40&lines=Systems+%26+Backend+with+Rust%2C+TypeScript+%26+PostgreSQL;Modern+Web+Apps+with+Next.js%2C+React%2C+Angular+%26+Vite;Researcher+in+AI%2C+Cybersecurity+%26+Intelligent+Security" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=99999&repeat=false&color=58A6FF&center=true&vCenter=true&width=720&height=40&lines=Software+Engineering+%E2%80%A2+AI+%E2%80%A2+Cybersecurity+%E2%80%A2+Intelligent+Security" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -110,29 +110,5 @@ const diego = {
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <img width="100%" src="./assets/pulse-line.svg" alt="" />
-</p>
-
-### GitHub Activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diego15055/diego15055/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/diego15055/diego15055/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/diego15055/diego15055/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-
-<br/><br/>
-
-<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=diego15055&bg_color=0d1117&color=58a6ff&line=1f6feb&point=c9d1d9&area=true&area_color=1f6feb&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=diego15055&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" />
-
-</div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:161b22,100:0d1117&height=100&section=footer" alt="Footer Wave" />
