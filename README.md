@@ -14,6 +14,9 @@
 <a href="https://www.linkedin.com/in/diego-s-araujo/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
+<a href="https://orcid.org/0009-0007-5487-5055" target="_blank">
+  <img src="https://img.shields.io/badge/ORCID-0009--0007--5487--5055-161B22?style=for-the-badge&logo=orcid&logoColor=A6CE39" alt="ORCID" />
+</a>
 <a href="https://github.com/diego15055?tab=followers">
   <img src="https://img.shields.io/github/followers/diego15055?style=for-the-badge&logo=github&label=Followers&color=1f6feb&labelColor=161b22" alt="GitHub Followers" />
 </a>
@@ -33,6 +36,7 @@ const diego = {
   education: "M.Sc. Candidate in Software Engineering",
   location: "São Paulo, Brazil 🇧🇷",
   linkedin: "https://www.linkedin.com/in/diego-s-araujo/",
+  orcid: "0009-0007-5487-5055",
   research: [
     "Software Engineering",
     "Cybersecurity",
@@ -51,6 +55,22 @@ const diego = {
 | **Frontend & UI** | Responsive, modern web interfaces with **Next.js**, **React**, **Angular**, **Vite** & **CSS/HTML** |
 | **Infra & Automation** | Infrastructure as Code (**OpenTofu / HCL**), **Shell** tooling, **Python** scripts & **GitHub Actions** |
 | **Research & Security** | M.Sc. research bridging **Software Engineering**, **Cybersecurity**, **Intelligent Security** & **AI** |
+
+### Academic & Research
+
+<table>
+  <tr>
+    <td>
+      <strong><a href="https://orcid.org/0009-0007-5487-5055">ORCID iD — 0009-0007-5487-5055</a></strong><br/>
+      <sub>M.Sc. Candidate in Software Engineering · Researcher</sub><br/><br/>
+      <img src="https://img.shields.io/badge/ORCID-Profile-161B22?style=flat-square&logo=orcid&logoColor=A6CE39" alt="ORCID Profile" />
+      <img src="https://img.shields.io/badge/Software_Engineering-1f6feb?style=flat-square&labelColor=161b22" alt="Software Engineering" />
+      <img src="https://img.shields.io/badge/Cybersecurity-1f6feb?style=flat-square&labelColor=161b22" alt="Cybersecurity" />
+      <img src="https://img.shields.io/badge/Intelligent_Security-1f6feb?style=flat-square&labelColor=161b22" alt="Intelligent Security" />
+      <img src="https://img.shields.io/badge/AI-1f6feb?style=flat-square&labelColor=161b22" alt="AI" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <img width="100%" src="./assets/pulse-line.svg" alt="" />
