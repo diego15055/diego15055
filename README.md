@@ -134,6 +134,14 @@ const diego = {
 
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diego15055/diego15055/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/diego15055/diego15055/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/diego15055/diego15055/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+
+<br/><br/>
+
 <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=diego15055&bg_color=0d1117&color=58a6ff&line=1f6feb&point=c9d1d9&area=true&area_color=1f6feb&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
 
 <br/><br/>
