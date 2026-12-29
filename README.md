@@ -56,21 +56,6 @@ const diego = {
 | **Infra & Automation** | Infrastructure as Code (**OpenTofu / HCL**), **Shell** tooling, **Python** scripts & **GitHub Actions** |
 | **Research & Security** | M.Sc. research bridging **Software Engineering**, **Cybersecurity**, **Intelligent Security** & **AI** |
 
-### Academic & Research
-
-<table>
-  <tr>
-    <td>
-      <strong><a href="https://orcid.org/0009-0007-5487-5055">ORCID iD — 0009-0007-5487-5055</a></strong><br/>
-      <sub>M.Sc. Candidate in Software Engineering · Researcher</sub><br/><br/>
-      <img src="https://img.shields.io/badge/ORCID-Profile-161B22?style=flat-square&logo=orcid&logoColor=A6CE39" alt="ORCID Profile" />
-      <img src="https://img.shields.io/badge/Software_Engineering-1f6feb?style=flat-square&labelColor=161b22" alt="Software Engineering" />
-      <img src="https://img.shields.io/badge/Cybersecurity-1f6feb?style=flat-square&labelColor=161b22" alt="Cybersecurity" />
-      <img src="https://img.shields.io/badge/Intelligent_Security-1f6feb?style=flat-square&labelColor=161b22" alt="Intelligent Security" />
-      <img src="https://img.shields.io/badge/AI-1f6feb?style=flat-square&labelColor=161b22" alt="AI" />
-    </td>
-  </tr>
-</table>
 
 <p align="center">
   <img width="100%" src="./assets/pulse-line.svg" alt="" />
